@@ -6,7 +6,7 @@
 
 ## 中文说明
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MIT + NO CLAUDE](https://img.shields.io/badge/License-MIT%20%2B%20NO%20CLAUDE-red.svg)](LICENSE)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://openclaw.ai)
 
 > 资深商标无效宣告答辩专家，针对他人对已注册商标提出的无效宣告请求，制定全链路答辩策略与应对方案。
