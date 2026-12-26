@@ -1,5 +1,11 @@
 # 商标无效宣告答辩技能 (Trademark Invalidity Defense)
 
+[中文](#中文说明) · [English](#english)
+
+---
+
+## 中文说明
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-blue)](https://openclaw.ai)
 
@@ -175,3 +181,34 @@ MIT License
 ---
 
 **免责声明**：本技能提供的答辩策略仅供参考，不构成正式法律意见。重大案件请咨询专业律师。
+
+---
+
+## English
+
+> **Trademark Invalidity Defense Expert Skill** — develops end-to-end defense strategies and evidence plans against trademark invalidation requests filed under China's Trademark Law (Articles 44 & 45).
+
+### Features
+
+- **Full-lifecycle defense**: From invalidation notice analysis and stability assessment to response drafting and oral hearing preparation.
+- **Absolute & relative grounds**: Covers Article 44 (Articles 10, 11, 12, bad-faith registration) and Article 45 (Articles 13, 15, 16, 30, 32).
+- **4-tier risk rating**: Red (high risk) / Orange (medium) / Yellow (low) / Green (minimal).
+- **Structured 4-part output**: `[Conclusion]`, `[Analysis]`, `[Defense Strategy]`, and `[Evidence Recommendations]`.
+- **Deadline reminder**: Highlights the strict **30-day statutory defense deadline** from receipt of notice.
+
+### Installation
+
+```bash
+# Option 1: via ClawHub
+openclaw skills install trademark-invalidity-defense
+
+# Option 2: manual install
+cd ~/.openclaw/workspace/skills
+git clone https://github.com/TimCheung-jx/trademark-invalidity-defense.git
+```
+
+### License & Disclaimer
+
+MIT License · Author: **[TimCheung-jx](https://github.com/TimCheung-jx)**
+
+**Disclaimer**: For informational reference only; does not constitute formal legal advice. Consult qualified IP counsel for active disputes.
